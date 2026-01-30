@@ -1,0 +1,38 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 51eaff7967f5735acf48bfc4906ca1ee
+      size: 887
+    outs:
+    - path: download/OFFSIDES.csv.xz
+      hash: md5
+      md5: 3262420f7ce6e3b6ee74c609c4a51b43
+      size: 34851808
+    - path: download/TWOSIDES.csv.xz
+      hash: md5
+      md5: c3d6235a51c62c942c958299871f5e8a
+      size: 387702456
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/OFFSIDES.csv.xz
+      hash: md5
+      md5: 3262420f7ce6e3b6ee74c609c4a51b43
+      size: 34851808
+    - path: download/TWOSIDES.csv.xz
+      hash: md5
+      md5: c3d6235a51c62c942c958299871f5e8a
+      size: 387702456
+    - path: stages/02_build.py
+      hash: md5
+      md5: 410fcb1cd5facbfb4ec43937e44c94ec
+      size: 1818
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 009a85c8f0357d0d518bf1a4ad2878fa
+      size: 700180113

@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "nsides-drug-side-effects-interactions-database",
+  "description": "nSIDES provides drug side effects and drug-drug interactions mined from the FDA Adverse Event Reporting System (FAERS). Contains high-confidence associations between drugs and adverse events or interaction effects.",
+  "keywords": ["toxicology", "pharmacovigilance", "drug-drug interactions", "adverse events", "FAERS"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "0.1.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Computational mining of FAERS reports",
+  "variableMeasured": ["Drug Side Effects", "Drug-Drug Interactions", "Proportional Reporting Ratio"]
+}

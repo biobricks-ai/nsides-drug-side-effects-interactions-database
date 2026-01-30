@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "nSIDES Release v0.1",
+  "url": "https://github.com/tatonetti-lab/nsides-release",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "http://tatonettilab.org/resources/nsides/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Tatonetti, Nicholas P., et al. 'Data-driven prediction of drug effects and interactions.' Science translational medicine 4.125 (2012): 125ra31-125ra31."
+}

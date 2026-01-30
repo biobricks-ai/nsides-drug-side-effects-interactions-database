@@ -1,0 +1,16 @@
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+      - stages/01_download.py
+    outs:
+      - download/OFFSIDES.csv.xz
+      - download/TWOSIDES.csv.xz
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+      - stages/02_build.py
+      - download/OFFSIDES.csv.xz
+      - download/TWOSIDES.csv.xz
+    outs:
+      - brick/data.parquet

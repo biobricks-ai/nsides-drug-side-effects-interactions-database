@@ -1,0 +1,79 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "source",
+      "description": "Source table (OFFSIDES or TWOSIDES)",
+      "dataType": "string"
+    },
+    {
+      "name": "drug_1_rxnorm_id",
+      "description": "RxNorm CUI of the first drug",
+      "dataType": "integer"
+    },
+    {
+      "name": "drug_1_concept_name",
+      "description": "Name of the first drug",
+      "dataType": "string"
+    },
+    {
+      "name": "drug_2_rxnorm_id",
+      "description": "RxNorm CUI of the second drug (for interactions)",
+      "dataType": "integer"
+    },
+    {
+      "name": "drug_2_concept_name",
+      "description": "Name of the second drug",
+      "dataType": "string"
+    },
+    {
+      "name": "condition_meddra_id",
+      "description": "MedDRA code of the adverse event condition",
+      "dataType": "integer"
+    },
+    {
+      "name": "condition_concept_name",
+      "description": "Name of the adverse event condition",
+      "dataType": "string"
+    },
+    {
+      "name": "A",
+      "description": "Number of reports prescribed the drug(s) that had the condition",
+      "dataType": "integer"
+    },
+    {
+      "name": "B",
+      "description": "Number of reports prescribed the drug(s) that did not have the condition",
+      "dataType": "integer"
+    },
+    {
+      "name": "C",
+      "description": "Number of reports not prescribed the drug(s) that had the condition",
+      "dataType": "integer"
+    },
+    {
+      "name": "D",
+      "description": "Number of reports not prescribed the drug(s) that did not have the condition",
+      "dataType": "integer"
+    },
+    {
+      "name": "PRR",
+      "description": "Proportional Reporting Ratio",
+      "dataType": "float"
+    },
+    {
+      "name": "PRR_error",
+      "description": "Error of the Proportional Reporting Ratio",
+      "dataType": "float"
+    },
+    {
+      "name": "mean_reporting_frequency",
+      "description": "Mean reporting frequency (A / (A + B))",
+      "dataType": "float"
+    }
+  ]
+}
