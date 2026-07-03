@@ -3,4 +3,5 @@ download/
 brick/
 __pycache__/
 *.pyc
+*.log
 .dvc/

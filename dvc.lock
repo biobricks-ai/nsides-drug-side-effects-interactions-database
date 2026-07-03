@@ -34,5 +34,5 @@ stages:
     outs:
     - path: brick/data.parquet
       hash: md5
-      md5: 009a85c8f0357d0d518bf1a4ad2878fa
+      md5: 770434c2c6da2d0ed47356e38b845465
       size: 700180113

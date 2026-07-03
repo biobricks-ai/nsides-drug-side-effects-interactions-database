@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "prov:Entity",
+  "schema:name": "nsides-drug-side-effects-interactions-database validation report",
+  "prov:generatedAtTime": "2026-07-03T10:33:07Z",
+  "bb:validator": "tools/bb_validate.py",
+  "bb:verdict": "PASS",
+  "bb:summary": {
+    "n_parquet_files": 1,
+    "total_rows": 46126947,
+    "total_bytes": 700180113,
+    "note": ""
+  },
+  "bb:deterministic_checks": [
+    {
+      "file": "data.parquet",
+      "path": "/mnt/raid2/biobricks/nsides-drug-side-effects-interactions-database/brick/data.parquet",
+      "rows": 46126947,
+      "cols": 14,
+      "bytes": 700180113,
+      "columns": [
+        {
+          "name": "source",
+          "type": "large_string"
+        },
+        {
+          "name": "drug_1_rxnorm_id",
+          "type": "int64"
+        },
+        {
+          "name": "drug_1_concept_name",
+          "type": "large_string"
+        },
+        {
+          "name": "drug_2_rxnorm_id",
+          "type": "int64"
+        },
+        {
+          "name": "drug_2_concept_name",
+          "type": "string"
+        },
+        {
+          "name": "condition_meddra_id",
+          "type": "int64"
+        },
+        {
+          "name": "condition_concept_name",
+          "type": "large_string"
+        },
+        {
+          "name": "A",
+          "type": "int64"
+        },
+        {
+          "name": "B",
+          "type": "int64"
+        },
+        {
+          "name": "C",
+          "type": "int64"
+        },
+        {
+          "name": "D",
+          "type": "int64"
+        },
+        {
+          "name": "PRR",
+          "type": "large_string"
+        },
+        {
+          "name": "PRR_error",
+          "type": "large_string"
+        },
+        {
+          "name": "mean_reporting_frequency",
+          "type": "large_string"
+        }
+      ],
+      "null_fraction": {
+        "source": 0.0,
+        "drug_1_rxnorm_id": 0.0,
+        "drug_1_concept_name": 0.0,
+        "drug_2_rxnorm_id": 0.069516,
+        "drug_2_concept_name": 0.069516,
+        "condition_meddra_id": 0.0,
+        "condition_concept_name": 0.0,
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "PRR": 0.0,
+        "PRR_error": 0.0,
+        "mean_reporting_frequency": 0.0
+      },
+      "all_null_columns": [],
+      "sample_rows": 50000,
+      "sample_dup_fraction": 0.0,
+      "sample_constant_columns": [
+        "source",
+        "drug_2_rxnorm_id",
+        "drug_2_concept_name"
+      ],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ],
+  "bb:datapackage_conformance": null,
+  "bb:web_validation": {
+    "verdict": "CONFIRMED",
+    "confidence": "high",
+    "checked_at": "2026-07-03",
+    "source": "nSIDES / Tatonetti Lab (nsides.io, tatonettilab.org)",
+    "notes": "OFFSIDES = off-label single-drug side effects; TWOSIDES = drug-drug interaction adverse-event associations. Both derived via signal detection (PRR, proportional reporting ratio) from FAERS spontaneous reports. Identifiers: drug RxNorm concept ids, condition MedDRA ids. Confidence counts A/B/C/D and PRR/PRR_error/mean_reporting_frequency columns all present as expected.",
+    "expected_scale": "OFFSIDES: millions of drug-adverse-event pairs; TWOSIDES: tens of millions of drug-pair/adverse-event associations",
+    "observed_rows_offsides": 3206557,
+    "observed_rows_twosides": 42920390,
+    "observed_rows_total": 46126947,
+    "scale_match": true,
+    "key_columns_confirmed": [
+      "drug_1_rxnorm_id",
+      "drug_2_rxnorm_id",
+      "condition_meddra_id",
+      "PRR",
+      "A",
+      "B",
+      "C",
+      "D",
+      "mean_reporting_frequency"
+    ],
+    "reference_urls": [
+      "https://nsides.io/",
+      "https://tatonettilab.org/offsides/",
+      "https://github.com/tatonetti-lab/nsides-release"
+    ]
+  }
+}
